@@ -1,7 +1,7 @@
 Version: 0.2 Korean
 Disclaimer: This is work in progress. Mechanisms and values are susceptible to change
 
-
+***
 
 ## 요약
 * Validator: Node A-team
@@ -108,7 +108,7 @@ A-team 은 Governance 역할을 수행함에 있어 아래 세가지 원칙을 �
 ## 시작하기
 A-team 은 현재 Cosmos test net 에서 검증인 노드 운영을 테스트 하고, 각종 인프라 및 보안 시스템을 구축하는 등 Cosmos Hub 검증인 노드 운영을 위한 준비 작업 중입니다. 
 Cosmos Hub 가 런칭 되면, 위임인은 Cosmos Voyager Wallet 을 통해 A-team 에 보유하고 있는 Atom 을 위임할 수 있습니다.
- A-team 또는 Cosmos 에 대해 궁금한 사항이 있으시거나, 보유 Atom 의 위임을 희망하시는 분은 아래 주소로 연락 바랍니다.
+ A-team 또는 Cosmos 에 대해 궁금한 사항이 있으시거나, 보유 Atom 의 위임을 희망하시는 분은 아래 주소로 연락 바랍니다.<br/>
 nodeateam@gmail.com
 
 
@@ -118,10 +118,10 @@ nodeateam@gmail.com
  주석
 * TIA Tier
 TIA (Telecommunications Industry Association) 라는 곳에서 데이터센터 가용성에
-대한 신뢰도를 판별하며, 등급은 Tier 1~ 4 까지 존재합니다
+대한 신뢰도를 판별하며, 등급은 Tier 1~ 4 까지 존재합니다.
 
-
-   **심층 방어, defense-in-depth
-시스템이 취할 수 있는 가장 최선의 보안 접근 방법입디다. 보호, 탐지, 대응으로 이루어진 보안 접근법으로, 침입 차단 시스템만으로는 완전한 방어가 이루어질
- 수는 없으므로 침입 시도나 침입에 대한 신속한 탐지와 대응이 동시에 이루어져야 합니다
+*심층 방어, defense-in-depth
+시스템이 취할 수 있는 가장 최선의 보안 접근 방법입니다. 
+보호, 탐지, 대응으로 이루어진 보안 접근법으로, 침입 차단 시스템만으로는 완전한 방어가 이루어질
+수는 없으므로 침입 시도나 침입에 대한 신속한 탐지와 대응이 동시에 이루어져야 합니다.
 
