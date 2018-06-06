@@ -1,7 +1,3 @@
-
-# Node A-team Cosmos Validator Proposal
-
-
 Version: 0.2 Korean
 Disclaimer: This is work in progress. Mechanisms and values are susceptible to change
 
@@ -18,8 +14,11 @@ Disclaimer: This is work in progress. Mechanisms and values are susceptible to c
 
 
 ## 회사 소개
-  Node A-team (이하 A-team)은 Cosmos Network 상에 검증인 노드인 ATEAM1 을 운영 중입니다. Cosmos 런칭 첫해의 검증인은 100 명으로 제한되며, A-team 은 검증인의 지위를 유지할 수 있는 충분한 수량의 ATOM 을 확보하고 있습니다. 위임인은 A-team 에 ATOM 을 위임함으로써 블록프로비전 (Block provisions: Atoms), 블록리워드 (Block rewards: Photons), 거래수수료 (Transaction fees: Whitelisted tokens)를 받게 됩니다.
-ATOM 보유자라면 누구나 A-team 에 ATOM 을 위임함으로써 업계 최고 수준의 운영 및 보안 서비스를 제공 받을 수 있습니다. 또한 10 만개 이상의 ATOM 을 위임한 고객에게는 A-team 만의 차별화된 서비스가 제공됩니다. A-team 은 대량위임 고객에게 전담 인력 운영 서비스, 주기적인 운영 리포트 및 Cosmos 와 관련된 다양한 이슈에 대한 분석 리포트, 암호화화폐 및 기타 자산 관련 다양한 세무상담, 고객 라운지 운영 및 다양한 고객 초청 행사 등을 제공합니다.
+Node A-team (이하 A-team)은 Cosmos Network 상에 검증인 노드인 ATEAM1 을 운영 중입니다.
+Cosmos 런칭 첫해의 검증인은 100 명으로 제한되며, A-team 은 검증인의 지위를 유지할 수 있는 충분한 수량의 ATOM 을 확보하고 있습니다.
+위임인은 A-team 에 ATOM 을 위임함으로써 블록프로비전 (Block provisions: Atoms), 블록리워드 (Block rewards: Photons), 거래수수료 (Transaction fees: Whitelisted tokens)를 받게 됩니다.
+ATOM 보유자라면 누구나 A-team 에 ATOM 을 위임함으로써 업계 최고 수준의 운영 및 보안 서비스를 제공 받을 수 있습니다.
+****또한 10 만개 이상의 ATOM 을 위임한 고객에게는 A-team 만의 차별화된 서비스가 제공됩니다. A-team 은 대량위임 고객에게 전담 인력 운영 서비스, 주기적인 운영 리포트 및 Cosmos 와 관련된 다양한 이슈에 대한 분석 리포트, 암호화화폐 및 기타 자산 관련 다양한 세무상담, 고객 라운지 운영 및 다양한 고객 초청 행사 등을 제공합니다.
  주요 특징
   A-team 은 위임인에 대한 신의와 코스모스 생태계의 발전을 최우선 운영원칙으로 준수합니다. 또한 DDOS 공격이나 해킹 등 외부의 악의적인 공격으로부터 야기될 수 있는 위임인의 손해를 방지하기 위해 최고 수준의 보안 환경을 갖추고 있습니다. 이와 더불어 고객별 전담 인력 운영, 주기적인 운영보고서 제공 등 차별화된 서비스를 제공합니다.
  • 100 만개 이상의 Atom 자체 보유
