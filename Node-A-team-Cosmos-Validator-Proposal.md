@@ -8,9 +8,9 @@ Disclaimer: This is work in progress. Mechanisms and values are susceptible to c
 
 
 ## 요약
-   • Validator: Node A-team
+• Validator: Node A-team
 • Website: nodeateam.com
- • Location: Seoul, Republic of Korea
+• Location: Seoul, Republic of Korea
 • Network: Gaia 5001 Testnet
 • Moniker: ATEAM1
 • PUB Key: 650f6c6987e66e424d0db3760b6daa4b972f70d2
