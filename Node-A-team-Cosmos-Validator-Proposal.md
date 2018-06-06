@@ -1,4 +1,11 @@
- Node A-team Cosmos Validator Proposal
+
+# Node A-team Cosmos Validator Proposal
+
+
+
+
+
+Node A-team Cosmos Validator Proposal
 요약
   Version: 0.2 Korean
 Disclaimer: This is work in progress. Mechanisms and values are susceptible to change
