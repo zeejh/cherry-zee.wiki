@@ -2,13 +2,12 @@
 # Node A-team Cosmos Validator Proposal
 
 
-
-
-
-Node A-team Cosmos Validator Proposal
-요약
-  Version: 0.2 Korean
+Version: 0.2 Korean
 Disclaimer: This is work in progress. Mechanisms and values are susceptible to change
+
+
+
+## 요약
    • Validator: Node A-team
 • Website: nodeateam.com
  • Location: Seoul, Republic of Korea
