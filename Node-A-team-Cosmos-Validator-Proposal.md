@@ -1,5 +1,5 @@
-Version: 0.2 Korean
-Disclaimer: This is work in progress. Mechanisms and values are susceptible to change
+Version: 0.2 Korean <br/>
+Disclaimer: This is work in progress. Mechanisms and values are susceptible to change<br/>
 
 ***
 
