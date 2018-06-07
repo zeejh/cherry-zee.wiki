@@ -117,10 +117,11 @@ nodeateam@gmail.com
 ***
 
 
- 주석
+## 주석
 * TIA Tier
 TIA (Telecommunications Industry Association) 라는 곳에서 데이터센터 가용성에
 대한 신뢰도를 판별하며, 등급은 Tier 1~ 4 까지 존재합니다.
+
 
 * 심층 방어, defense-in-depth
 시스템이 취할 수 있는 가장 최선의 보안 접근 방법입니다. <br/>
