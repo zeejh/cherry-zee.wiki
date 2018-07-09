@@ -1,6 +1,6 @@
 [[Translate into Korean]](https://github.com/zeejh/NodeATeam/wiki/Node-A-team-Cosmos-Validator-Proposal-(Korean))
 
-<div style="text-align: right"><img src="/default/image/sms.png" width="100" /></div>
+<div style="text-align: right">[[Translate into Korean]](https://github.com/zeejh/NodeATeam/wiki/Node-A-team-Cosmos-Validator-Proposal-(Korean))</div>
 
 Version: 0.5 English <br/>
 Disclaimer: This is work in progress. Mechanisms and values are susceptible to change<br/>
