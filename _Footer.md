@@ -1,1 +1,1 @@
-kor
+Node A-team Cosmos Validator Proposal
