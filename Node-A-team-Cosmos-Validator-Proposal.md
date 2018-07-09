@@ -130,10 +130,10 @@ TIA (Telecommunications Industry Association) 라는 곳에서 데이터센터 �
 수는 없으므로 침입 시도나 침입에 대한 신속한 탐지와 대응이 동시에 이루어져야 합니다.
 
 
-=
+*************
 
 
-Version: 0.5 Korean <br/>
+Version: 0.5 English <br/>
 Disclaimer: This is work in progress. Mechanisms and values are susceptible to change<br/>
 
 ***
