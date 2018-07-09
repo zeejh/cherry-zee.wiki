@@ -111,7 +111,7 @@ A-team 은 Governance 역할을 수행함에 있어 아래 세가지 원칙을 �
 A-team 은 현재 Cosmos test net 에서 검증인 노드 운영을 테스트 하고, 각종 인프라 및 보안 시스템을 구축하는 등 Cosmos Hub 검증인 노드 운영을 위한 준비 작업 중입니다. <br/>
 Cosmos Hub 가 런칭 되면, 위임인은 Cosmos Voyager Wallet 을 통해 A-team 에 보유하고 있는 Atom 을 위임할 수 있습니다.<br/>
  A-team 또는 Cosmos 에 대해 궁금한 사항이 있으시거나, 보유 Atom 의 위임을 희망하시는 분은 아래 주소로 연락 바랍니다.<br/><br/>
-nodeateam@gmail.com
+contact@nodeateam.com
 
 
 ***
