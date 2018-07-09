@@ -98,9 +98,11 @@ Will be updated soon.
 ## To begin with A-team...
 A-team is currently operating a Validator node on Cosmos testnet (gaia-6002 testnet), and is preparing for multiple infrastructure and security system to be fully ready for Cosmos Hub Validator node operation. With the launch of the Cosmos Hub, delegators can delegate their Atoms to A-team through Cosmos Voyager Wallet.<br/><br/>
 If there are any questions regarding Cosmos Network or A-Team, or if you are interested in delegating Atoms to A-team, please contact the e-mail address below:
+
 <br/>
 contact@nodeateam.com
 <br/>
+
 Thank you.
 
 ***
