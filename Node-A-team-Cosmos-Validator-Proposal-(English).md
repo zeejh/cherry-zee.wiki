@@ -1,4 +1,4 @@
-[Language : Korean](https://github.com/zeejh/NodeATeam/wiki/Node-A-team-Cosmos-Validator-Proposal-(Korean))
+[Translate into Korean](https://github.com/zeejh/NodeATeam/wiki/Node-A-team-Cosmos-Validator-Proposal-(Korean))
 
 Version: 0.5 English <br/>
 Disclaimer: This is work in progress. Mechanisms and values are susceptible to change<br/>
