@@ -18,7 +18,7 @@ Disclaimer: This is work in progress. Mechanisms and values are susceptible to c
 
 
 ## Company Introduction
-Node A-team (A-team below) is operating a Validator node named ATEAM1 on Cosmos Network. On the first year of the launch, Cosmos Network limits number of Validators to 100, and A-team has already acquired enough staking token (ATOM) to be eligible for Validator title in the network. Through the delegation of ATOMs to A-team, delegators can earn block provisions (Atoms), block rewards (Photons) and transaction fees (whitelisted tokens).<br/>
+Node A-team (A-team below) is operating a Validator node named ATEAM1 on Cosmos Network. On the first year of the launch, Cosmos Network limits number of Validators to 100, and A-team has already acquired enough staking token (ATOM) to be eligible for Validator title in the network. Through the delegation of ATOMs to A-team, delegators can earn block provisions (Atoms), block rewards (Photons) and transaction fees (whitelisted tokens).<br/><br/>
 Atom holders can delegate their Atoms to A-team to receive the highest level of security and operation services. Furthermore, preferential and differentiated services will be provided for delegators who delegated more than 100k Atoms. A-team promises to provide personalized operation services, periodical operation report as well as various issue analysis reports related to Cosmos Network, tax consultation for cryptocurrency and other assets, and open customer lounge with multiple invitational events.
  
 ***
@@ -66,7 +66,7 @@ A-team goes in line with highest levels of security system and operating methods
 ***
 
 ## Customer Communication Channels
-A-team allocates personalized staff for high-volume delegators. Customers can always send inquiries regarding delegation, governance and other issues related to Cosmos Network and expect an answer from personalized staff. Staff member can be reached via e-mail, phone, messenger and any other communication methods.<br/>
+A-team allocates personalized staff for high-volume delegators. Customers can always send inquiries regarding delegation, governance and other issues related to Cosmos Network and expect an answer from personalized staff. Staff member can be reached via e-mail, phone, messenger and any other communication methods.<br/><br/>
 Also, A-team will hold regular meet-ups. Especially, for issues regarding governance voting agenda, delegators will be informed of voting topics, explanation about each topic and voting options, and the schedule of the meet-ups in advance for freedom and transparency of the discussion.
 
 ***
@@ -78,11 +78,12 @@ A-team provides periodic operation report for high-volume delegators. The operat
 ***
 
 ## Governance
-A-team is focused on the maintenance of Cosmos system maintenance as well as mid to long-term growth of Cosmos Ecosystem through the operation of full-nodes and participation to all decision making process. A-team promises to consider every important decision with a transparent and customer-driven stance for the benefit of all.<br/>
+A-team is focused on the maintenance of Cosmos system maintenance as well as mid to long-term growth of Cosmos Ecosystem through the operation of full-nodes and participation to all decision making process. A-team promises to consider every important decision with a transparent and customer-driven stance for the benefit of all.<br/><br/>
 To execute its role in governance, A-team promises to follow the below three rules:
 1. A-Team will always put mid and long-term benefit of Cosmos Network as priority over short-term benefits
 2. Will provide crucial information to delegators for rational decision making
 3. Will put transparency and loyalty as the top operation priority<br/>
+<br/>
 Various issues and decision making related to the governance will be shared through periodic operation report.
 
 
@@ -95,11 +96,12 @@ Will be updated soon.
 ***
 
 ## To begin with A-team...
-A-team is currently operating a Validator node on Cosmos testnet (gaia-6002 testnet), and is preparing for multiple infrastructure and security system to be fully ready for Cosmos Hub Validator node operation. With the launch of the Cosmos Hub, delegators can delegate their Atoms to A-team through Cosmos Voyager Wallet.<br/>
+A-team is currently operating a Validator node on Cosmos testnet (gaia-6002 testnet), and is preparing for multiple infrastructure and security system to be fully ready for Cosmos Hub Validator node operation. With the launch of the Cosmos Hub, delegators can delegate their Atoms to A-team through Cosmos Voyager Wallet.<br/><br/>
 If there are any questions regarding Cosmos Network or A-Team, or if you are interested in delegating Atoms to A-team, please contact the e-mail address below:
 <br/>
 contact@nodeateam.com
 <br/>
+Thank you.
 
 ***
 
