@@ -127,7 +127,13 @@ contact@nodeateam.com
 ## 주석
 * TIA Tier<br/>
 TIA (Telecommunications Industry Association) 라는 곳에서 데이터센터 가용성에
-대한 신뢰도를 판별하며, 등급은 Tier 1~ 4 까지 존재합니다.
+대한 신뢰도를 판별하며, 등급은 Tier 1~ 4 까지 존재합니다.<br/>
+
+> TIA Tiering 요약표
+<img width="613" alt="tia tiering summary chart_english" src="https://user-images.githubusercontent.com/40004470/42445051-d5372a86-83ac-11e8-9858-dd06912044ef.png">
+<br/>
+<br/>
+
 
 * 심층 방어, defense-in-depth<br/>
 시스템이 취할 수 있는 가장 최선의 보안 접근 방법입니다. <br/>
