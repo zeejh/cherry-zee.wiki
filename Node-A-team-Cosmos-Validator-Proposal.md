@@ -1,4 +1,4 @@
-Version: 0.2 Korean <br/>
+Version: 0.5 Korean <br/>
 Disclaimer: This is work in progress. Mechanisms and values are susceptible to change<br/>
 
 ***
@@ -7,7 +7,7 @@ Disclaimer: This is work in progress. Mechanisms and values are susceptible to c
 * Validator: Node A-team
 * Website: nodeateam.com
 * Location: Seoul, Republic of Korea
-* Network: Gaia 5001 Testnet
+* Network: Gaia 6002 Testnet
 * Moniker: ATEAM1
 * PUB Key: 650f6c6987e66e424d0db3760b6daa4b972f70d2
 
@@ -17,7 +17,7 @@ Disclaimer: This is work in progress. Mechanisms and values are susceptible to c
 
 ## 회사 소개
 Node A-team (이하 A-team)은 Cosmos Network 상에 검증인 노드인 ATEAM1 을 운영 중입니다.<br/>
-Cosmos 런칭 첫해의 검증인은 100 명으로 제한되며, A-team 은 검증인의 지위를 유지할 수 있는 충분한 수량의 ATOM 을 확보하고 있습니다.<br/>
+Cosmos 런칭 첫해의 검증인은 100명으로 제한되며, A-team 은 검증인의 지위를 유지할 수 있는 충분한 수량의 ATOM 을 확보하고 있습니다.<br/>
 위임인은 A-team 에 ATOM 을 위임함으로써 블록프로비전 (Block provisions: Atoms), 블록리워드 (Block rewards: Photons), 거래수수료 (Transaction fees: Whitelisted tokens)를 받게 됩니다.<br/>
 ATOM 보유자라면 누구나 A-team 에 ATOM 을 위임함으로써 업계 최고 수준의 운영 및 보안 서비스를 제공 받을 수 있습니다.<br/>
 또한 10 만개 이상의 ATOM 을 위임한 고객에게는 A-team 만의 차별화된 서비스가 제공됩니다. <br/>
@@ -28,23 +28,25 @@ A-team 은 대량위임 고객에게 전담 인력 운영 서비스, 주기적�
 ## 주요 특징
 A-team 은 위임인에 대한 신의와 코스모스 생태계의 발전을 최우선 운영원칙으로 준수합니다. <br/>
 또한 DDOS 공격이나 해킹 등 외부의 악의적인 공격으로부터 야기될 수 있는 위임인의 손해를 방지하기 위해 최고 수준의 보안 환경을 갖추고 있습니다.<br/>
-이와 더불어 고객별 전담 인력 운영, 주기적인 운영보고서 제공 등 차별화된 서비스를 제공합니다.
+이와 더불어 고객별 전담 인력 운영, 주기적인 운영보고서 제공 등 차별화된 서비스를 제공합니다.<br/>
 * 100 만개 이상의 Atom 자체 보유
-* 최고수준의보안전문인력,시스템및운영방식
+* 최고 수준의 보안 전문 인력,시스템 및 운영 방식
 * TIA Tier3* 등급의 데이터센터
 * 글로벌 최상위 인증기관을 통한 주기적인 보안 감사
 * 대량위임고객 대상 전담 인력을 운영
 * 주기적인 운영 리포트 제공
-* 100 만개 이상의 Atom 자체 보유
-<br/>
-A-team 은 자체적으로 100 만개 이상의 Atom 을 보유하고 있으며, 보유 Atom 전량을 Staking 합니다.
+
+***
+
+## 100 만개 이상의 Atom 자체 보유
+A-team 은 자체적으로 100 만개 이상의 Atom 을 보유하고 있으며, 보유 Atom 전량을 Staking 합니다.<br/>
 이에 따라 A-team 은 안정적인 검증인 노드 운영 지위를 유지하며, 이중서명(double signing), 투표불참(nonvoting) 등 위임인의 이익에 반하는 행위, 즉 slashing 가능성이 있는 행위를 원천적으로 차단합니다.
 
 ***
 
 ## 보안 인프라 시스템
 A-team 의 CISO 를 비롯한 보안팀은 국내 최고 수준의 보안 전문가들로 구성되어 있으며,
-최고 수준의 보안 인프라 시스템 및 운영방식을 갖추고 있습니다
+최고 수준의 보안 인프라 시스템 및 운영방식을 갖추고 있습니다.<br/>
 * ISO27001, ISMS 선임심사원, PIMS 심사원, 정부 정보보호 자문 위원을 역임 중인 최고 수준의 보안 전문가가 CISO 재임
 * 정보시스템에 대한 2factor 방식을 적용, 엄격한 인증 관리
 * FW, WFW, IPS, FDS 등 Defense in depth** 방식의 심층적 정보보호 적용
@@ -57,9 +59,9 @@ A-team 의 CISO 를 비롯한 보안팀은 국내 최고 수준의 보안 전문
 A-team 의 데이터 센터는 최고 수준의 안정성과 보안 수준을 갖춘 TIA Tier3 등급을 준수하며,
 이슈사항에 대해 365 일 24 시간 즉각적인 대응이 가능합니다.
 
-* 전산시스템에 대한 영향 없이 정기 예방 점검과 유지 보수와 같은 계획된 활동이 가능
-* 전력과냉각의공급경로의복수구성,웹및스토리지의인터넷회선 분리를 통해 안정적인 서비스 제공
-* 365일24시간트래픽및시스템모니터링뿐만아니라케이블링, OS 인스톨, 시스템 장애처리를 위한 운영 인력 상주
+* 전산 시스템에 대한 영향 없이 정기 예방 점검과 유지 보수와 같은 계획된 활동이 가능
+* 전력과 냉각의 공급 경로의 복수 구성,웹 및 스토리지의 인터넷 회선 분리를 통해 안정적인 서비스 제공
+* 365일24시간 트래픽 및 시스템 모니터링 뿐만 아니라 케이블링, OS 인스톨, 시스템 장애처리를 위한 운영 인력 상주
 * ISMS 정보보호인증 취득
 
 ***
@@ -94,8 +96,8 @@ A-team 은 대량위임고객에게 주기적인 운영보고서를 제공합니
   A-team 은 Full-node 운영을 통해 코스모스 허브의 체제 유지를 담당하는 것과 동시에 코스모스 에코시스템의 중장기적 발전을 위한 모든 의사결정 과정에 참여합니다. A team 은 코스모스와 참여자 모두의 이익을 위하여 투명하고, 최선을 다해 의사결정과정에 참여할 것을 약속합니다.<br/>
 A-team 은 Governance 역할을 수행함에 있어 아래 세가지 원칙을 준수합니다.
 1. 단기적 이익이 아닌, 코스모스의 중장기적 이익을 최우선으로 생각합니다
-1. 위임인의 합리적 의사결정을 위해 최선의 정보 제공을 약속합니다
-1. 투명성과 위임인에 대한 신의를 최우선 운영 원칙으로 준수합니다.<br/>
+2. 위임인의 합리적 의사결정을 위해 최선의 정보 제공을 약속합니다
+3. 투명성과 위임인에 대한 신의를 최우선 운영 원칙으로 준수합니다.<br/>
  Governance 와 관련된 다양한 이슈 및 의사결정 사항은 운영리포트를 통해 주기적으로 공유됩니다.
 
 
@@ -121,6 +123,8 @@ contact@nodeateam.com
 * TIA Tier
 TIA (Telecommunications Industry Association) 라는 곳에서 데이터센터 가용성에
 대한 신뢰도를 판별하며, 등급은 Tier 1~ 4 까지 존재합니다.
+
+
 
 
 * 심층 방어, defense-in-depth
