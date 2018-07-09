@@ -138,5 +138,9 @@ TIA (Telecommunications Industry Association) 라는 곳에서 데이터센터 �
 * 심층 방어, defense-in-depth<br/>
 시스템이 취할 수 있는 가장 최선의 보안 접근 방법입니다. <br/>
 보호, 탐지, 대응으로 이루어진 보안 접근법으로, 침입 차단 시스템만으로는 완전한 방어가 이루어질
-수는 없으므로 침입 시도나 침입에 대한 신속한 탐지와 대응이 동시에 이루어져야 합니다.
+수는 없으므로 침입 시도나 침입에 대한 신속한 탐지와 대응이 동시에 이루어져야 합니다.<br/><br/>
 
+
+[[ Translate to English > ]](https://github.com/zeejh/NodeATeam/wiki/Node-A-team-Cosmos-Validator-Proposal-(English))
+
+<br/><br/>
