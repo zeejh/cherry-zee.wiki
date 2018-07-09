@@ -112,9 +112,10 @@ Thank you.
 * TIA Tier<br/>
 Standard for data center availability provided by TIA (Telecommunications Industry Association) and ranges from Tier 1-4.<br/>
 
-<TIA Tiering Summary Chart>
+> TIA Tiering Summary Chart
 <img width="613" alt="tia tiering summary chart_english" src="https://user-images.githubusercontent.com/40004470/42445051-d5372a86-83ac-11e8-9858-dd06912044ef.png">
-
+<br/>
+<br/>
 
 * Defense-in-depth<br/>
 The best method to achieve successful security. Defense-in-depth operated with three steps: protection, detection and correspondence. Since perfect protection cannot be attained only through protection from network attacks, this method considers fast detection and correspondence simultaneously.
