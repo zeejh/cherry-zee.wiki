@@ -118,6 +118,9 @@ Standard for data center availability provided by TIA (Telecommunications Indust
 <br/>
 
 * Defense-in-depth<br/>
-The best method to achieve successful security. Defense-in-depth operated with three steps: protection, detection and correspondence. Since perfect protection cannot be attained only through protection from network attacks, this method considers fast detection and correspondence simultaneously.
+The best method to achieve successful security. Defense-in-depth operated with three steps: protection, detection and correspondence. Since perfect protection cannot be attained only through protection from network attacks, this method considers fast detection and correspondence simultaneously.<br/><br/>
 
 
+[[ Translate to Korean > ]](https://github.com/zeejh/NodeATeam/wiki/Node-A-team-Cosmos-Validator-Proposal-(Korean))
+
+<br/><br/>
